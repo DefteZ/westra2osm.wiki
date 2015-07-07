@@ -10,10 +10,10 @@ This tool can be used for comparing mountain passes that present in Openstreetma
 Now you can see working example for [Trans-Ili Alatau](https://en.wikipedia.org/wiki/Trans-Ili_Alatau) (Заилийский Алатау, Zailiysky Alatau) 
 Trans-Ili Alatau is a part of the Northern Tian Shan mountain system.
 
-#Run with command
+### Run with command
 ./westra2osm/pass_validator.py -s westra2osm/zaili.hlg  -f /usr/www/deftez.org/osm/IleAlatau_pass_validator.html
 
-# COntent of polygon file westra2osm/zaili.hlg (you can use --poly option instead. See /pass_validator.py -h for details)
+### COntent of polygon file westra2osm/zaili.hlg (you can use --poly option instead. See /pass_validator.py -h for details):
 [HIGHLIGHTING]
 zoom=11
 PointLon_1=77.5422654402668
