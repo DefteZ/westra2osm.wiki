@@ -11,7 +11,7 @@ Now you can see working example for [Trans-Ili Alatau](https://en.wikipedia.org/
 Trans-Ili Alatau is a part of the Northern Tian Shan mountain system.
 
 ### Run with command
-./westra2osm/pass_validator.py -s westra2osm/zaili.hlg  -f /usr/www/deftez.org/osm/IleAlatau_pass_validator.html
+./westra2osm/pass_validator.py -s zaili.hlg  -f IleAlatau_pass_validator.html
 
 ### COntent of polygon file westra2osm/zaili.hlg (you can use --poly option instead. See /pass_validator.py -h for details):
 [HIGHLIGHTING]
