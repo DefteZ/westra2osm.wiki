@@ -61,3 +61,10 @@ PointLat_21=43.3066934062597
 
 Output result you can see:
 [deftez.org/osm/IleAlatau_pass_validator.html](http://deftez.org/osm/IleAlatau_pass_validator.html)
+
+##Future plans
+- make direct link to westra.ru for each pass
+- make direct link to osm node for each pass
+- print difficult scale
+- print elevation
+- print distance between points 
